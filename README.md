@@ -11,14 +11,35 @@ Central source for reusable development rules for AI coding agents.
 
 ## Usage
 
-Copy the complete required skill directories from `.agents/skills/` into the target repository's `.agents/skills/`. Keep the `SKILL.md`, references, agents metadata and assets together.
+Install the Git package as a development dependency. Pin an actual released tag or full commit SHA (rather than main) and commit the generated lockfile.
 
-Reference the required skills in the target repository's `AGENTS.md`. Agents should read the main instructions and load supporting references only when relevant.
+```bash
+npm install --save-dev "git+https://github.com/Vminus3/agent-skills.git#<commit-or-tag>"
+```
+
+Add scripts in the consuming project's package.json, selecting the skills needed by that project:
+
+```json
+{
+  "scripts": {
+    "skills:sync": "agent-skills sync readable-code typescript-architecture",
+    "skills:check": "agent-skills check readable-code typescript-architecture"
+  }
+}
+```
+
+Run `npm run skills:sync` explicitly after installing/updating the package and commit the local copies under `.agents/skills/` together with the package and lockfile. This command replaces the selected package-owned directories, including obsolete files; do not make local edits inside those directories. Other skills are not touched. The installation itself does not modify the consuming repository.
+
+Reference the local SKILL.md files in AGENTS.md so agents can read them before npm installation. Run `npm run skills:check` after `npm ci` in CI; the check fails on missing, changed or extra files in selected skills without writing anything.
 
 ## Versioning
 
-Use a specific source commit or release tag when distributing skills. Record the source revision in consuming projects. Review upgrades in pull requests instead of silently consuming changes from main. Releases are created manually.
+Use SemVer, a pinned Git commit or release tag, and the lockfile. Review consumer upgrades through pull requests. Releases are created manually. The package is marked private to prevent accidental npm registry publication; the GitHub repository is public.
+
+## Development
+
+Requires Node.js 22.18 or newer. Run `npm ci`, `npm run check`, `npm test` and `npm pack --dry-run` to validate changes. The Git dependency builds its CLI from TypeScript with the prepare lifecycle; compiled output is not tracked.
 
 ## Deutsch
 
-Dieses Repository dient als zentrale Quelle für wiederverwendbare Entwicklungsregeln. Kopiere benötigte Skill-Verzeichnisse vollständig in das jeweilige Zielprojekt, referenziere sie in dessen AGENTS.md und halte die Quellrevision fest. Aktualisierungen erfolgen kontrolliert über Pull Requests. Releases werden manuell erstellt.
+Dieses Repository dient als zentrale Quelle. Installiere das Git-Paket mit einer festen Revision als Entwicklungsabhängigkeit. Führe `npm run skills:sync` nach einer Aktualisierung aus und committe die lokalen Kopien zusammen mit package.json und Lockfile. CI prüft die Kopien mit `npm run skills:check`. Die lokalen Skills bleiben für Agenten auch ohne npm-Installation verfügbar. Releases werden manuell erstellt.
