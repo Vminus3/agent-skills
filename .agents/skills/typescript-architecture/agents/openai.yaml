@@ -1,0 +1,14 @@
+interface:
+  display_name: TypeScript Architecture
+  short_description: TypeScript-Module strukturieren und Abhängigkeiten prüfen
+  default_prompt: Nutze $typescript-architecture, um die betroffenen Module zu prüfen
+    und die Änderung passend zur Projektarchitektur umzusetzen.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
