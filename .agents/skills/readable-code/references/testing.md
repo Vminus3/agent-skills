@@ -1,0 +1,2 @@
+# Tests
+Name tests by observable behavior and condition. Use Arrange–Act–Assert when useful. Prefer deterministic fixtures and focused assertions; multiple assertions are fine for one behavior. Avoid excessive mocking and hidden fixture state. Follow existing test framework and project TDD rules.
