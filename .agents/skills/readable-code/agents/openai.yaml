@@ -1,0 +1,14 @@
+interface:
+  display_name: readable code
+  short_description: Write, modify, refactor and review source code for human comprehension.
+    Apply to implementation, bug fixes, tests and code reviews across languages, especially
+    TypeScript, Kotlin and Java.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
