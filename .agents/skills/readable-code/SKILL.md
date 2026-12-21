@@ -27,6 +27,7 @@ Optimize for the time a developer unfamiliar with the implementation needs to un
 - Name complex conditions and meaningful constants. Do not extract obvious literals or trivial expressions mechanically.
 - Prefer existing abstractions and idiomatic language features. Apply KISS and YAGNI; avoid speculative interfaces, factories and generic frameworks. Do not force DRY across unrelated concepts.
 - Use types to express domain constraints and absence. Avoid unsafe casts and suppressed checks. Follow project conventions for explicit types.
+- Document every public function and method in the standard language format. Usually use one short sentence plus a meaningful description for every parameter, including optional ones. Omit obvious details, examples and cross-references. Apply references/comments.md when writing or reviewing public APIs.
 - Explain why, invariants, tradeoffs and non-obvious constraints in comments; do not narrate code. Keep comments accurate.
 - Make failures explicit and actionable. Preserve causes; never silently swallow unexpected errors. Do not expose secrets.
 - Tests should describe behavior, use meaningful fixtures and clearly separate setup, action and assertion where useful. Avoid testing implementation details unnecessarily.

@@ -17,6 +17,14 @@ Read the diff once as a developer encountering this behavior for the first time.
 - Do names match the domain and the guarantees the code actually provides?
 - Can I explain each call, including flags and units, without opening its declaration?
 
+## Public API documentation
+
+- Does every public function have accurate documentation, directly or through a complete inherited contract?
+- Can one short sentence convey its purpose?
+- Does each parameter, including optional ones, have a meaningful description with relevant units and constraints?
+- Do return and exception details add information callers need?
+- Have examples, cross-references, redundant tags and obvious wording been removed?
+
 ## Structure
 
 - Do visual groups reflect meaningful steps at a consistent level of detail?
