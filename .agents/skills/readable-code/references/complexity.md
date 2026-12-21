@@ -1,27 +1,15 @@
 # Complexity
 
-Review nesting, branching, hidden state and the number of concepts a reader must track. Use thresholds in SKILL.md as prompts, not gates. Cognitive and cyclomatic complexity are distinct metrics; use configured analyzers for actual measurements. Do not add tooling without authorization.
+Inspect branching, hidden state and how many definitions a reader visits for one decision. Treat these thresholds as review prompts. Distinguish cognitive from cyclomatic complexity. Do not add tooling without authorization.
 
-Count the definitions a reader needs to visit to reconstruct one decision. Inline trivial private helpers when their names hide the rule.
+| Metric | Target | Review at |
+|---|---:|---:|
+| Function lines | — | 40 |
+| Parameters | 3 | 5 |
+| Nesting depth | 2 | 4 |
+| Cognitive complexity | 10 | 15 |
+| Cyclomatic complexity | — | 10 |
+| Line length | Project style | Project limit, otherwise over 120 |
+| File lines | — | 400 |
 
-## Before
-
-```typescript
-const ownsProject = () => user.id === project.ownerId;
-const isAdmin = () => user.role === 'admin';
-const hasAccess = () => ownsProject() || isAdmin();
-return hasAccess() && !project.isArchived;
-```
-
-## After
-
-```typescript
-const isOwner = user.id === project.ownerId;
-const isAdmin = user.role === 'admin';
-
-return (isOwner || isAdmin) && !project.isArchived;
-```
-
-## Why and when
-
-Both eligibility checks and the archive restriction fit together. This assumes ordinary data fields. Preserve lazy evaluation for expensive or observable reads and keep shared authorization policies centralized.
+Do not split coherent code, introduce wrappers or hide complexity merely to meet metrics. Use existing analyzers if available; never claim measured scores without measurement. Project-specific rules take precedence over these defaults.
