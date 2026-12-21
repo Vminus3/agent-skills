@@ -5,6 +5,15 @@ description: Write, modify, refactor and review source code for human comprehens
 # Readable Code
 Optimize for human comprehension, not brevity, cleverness or theoretical elegance.
 
+## Human readability principles
+
+Optimize for the time a developer unfamiliar with the implementation needs to understand and safely change it.
+
+- Show the purpose and primary flow from top to bottom. Keep related logic close and group steps visually.
+- Minimize what readers must remember or look up. Extract details they can safely skip and inline helpers that fragment one rule.
+- Name domain concepts and meaningful intermediate results. Prefer positive conditions and avoid double negatives.
+- Make calls understandable without opening declarations. Keep mutations, failure paths and execution order predictable.
+
 ## Workflow
 1. Read applicable AGENTS.md, architecture rules and nearby code. Identify behavior and scope; resolve consequential ambiguity before implementing.
 2. Choose the simplest correct implementation. Preserve behavior unless the task requires a change. Do not refactor unrelated code.
@@ -23,23 +32,29 @@ Optimize for human comprehension, not brevity, cleverness or theoretical eleganc
 - Tests should describe behavior, use meaningful fixtures and clearly separate setup, action and assertion where useful. Avoid testing implementation details unnecessarily.
 - Preserve security, correctness, performance requirements and architectural boundaries. Formatting follows existing project tooling.
 
-## Review thresholds (heuristics, not mandatory limits)
+## Review thresholds
+
+First check whether readers can find, explain and change the rule. Use these numbers only as prompts.
+
+
 | Metric | Target | Review at |
 |---|---:|---:|
-| Function lines | 25 | 40 |
+| Function lines | — | 40 |
 | Parameters | 3 | 5 |
 | Nesting depth | 2 | 4 |
 | Cognitive complexity | 10 | 15 |
-| Cyclomatic complexity | 5 | 10 |
-| Line length | 120 | over 120 |
-| File lines | 250 | 400 |
+| Cyclomatic complexity | — | 10 |
+| Line length | Project style | Project limit, otherwise over 120 |
+| File lines | — | 400 |
+
 Do not split coherent code, introduce wrappers or hide complexity merely to meet metrics. Use existing analyzers if available; never claim measured scores without measurement. Project-specific rules take precedence over these defaults.
 
 ## Reference routing
+- Reading flow and layout: references/human-readability.md, references/visual-structure.md
 - Naming: references/naming.md
 - Functions and control flow: references/functions.md, references/control-flow.md
 - Complexity and abstraction: references/complexity.md, references/abstractions.md
 - Documentation and errors: references/comments.md, references/error-handling.md
 - Tests and refactoring: references/testing.md, references/refactoring.md
 - Final review: references/review-checklist.md
-- Language: references/languages/typescript.md, kotlin.md or java.md (same directory).
+- Language: references/languages/typescript.md, references/languages/kotlin.md or references/languages/java.md.
