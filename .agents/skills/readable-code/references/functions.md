@@ -1,2 +1,3 @@
 # Functions
-Keep a coherent level of abstraction. Extract a function when its name explains a meaningful operation; avoid forwarding wrappers. Prefer explicit dependencies and return values. Group parameters into a typed object only when they form a coherent concept. Keep side effects visible.
+
+Keep a consistent level of detail within a function. Avoid forwarding wrappers. Label ambiguous flags and adjacent same-type arguments with named arguments where supported. Group parameters into a typed object only when they form one concept.

@@ -6,7 +6,7 @@ Central source for reusable development rules for AI coding agents.
 
 | Skill | Purpose |
 | --- | --- |
-| [Readable Code](.agents/skills/readable-code/SKILL.md) | Human-readable implementations, naming, complexity, testing and focused reviews. Supports TypeScript, Kotlin and Java. |
+| [Readable Code](.agents/skills/readable-code/SKILL.md) | Write and review code for first-time readers. Require concise public API docs covering every parameter. Load focused references only for unresolved decisions. Supports TypeScript, Kotlin and Java. |
 | [TypeScript Architecture](.agents/skills/typescript-architecture/SKILL.md) | Feature boundaries, Clean Architecture, dependency direction and incremental architectural changes. |
 
 ## Usage

@@ -1,2 +1,3 @@
 # Naming
-Use domain terms consistently: `installationToken` instead of `t`, `pullRequestNumber` instead of `n`. Use verbs for actions and predicates such as `isProtected` for booleans. Include units where ambiguity matters (`timeoutMs`). Avoid redundant type suffixes and misleading names. Short loop indices are fine in narrow scopes.
+
+Use verbs for actions. Describe what a result means to the caller rather than how it was computed. Avoid generic labels, unexplained abbreviations and redundant type suffixes. Keep short indices local to small loops. Check that names promise only guarantees the implementation provides.

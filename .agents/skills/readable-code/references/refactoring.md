@@ -1,2 +1,3 @@
 # Refactoring
-Preserve observable behavior, evaluation order, side effects and error contracts unless explicitly changing them. Make focused changes; use characterization tests where behavior is unclear. Avoid unrelated cleanup. Report risks and verification gaps.
+
+Use characterization tests when current behavior is unclear. Compare evaluation order, side effects and error contracts before and after the change. Keep conditional work behind its original guard unless a behavior change is requested. Avoid unrelated cleanup.

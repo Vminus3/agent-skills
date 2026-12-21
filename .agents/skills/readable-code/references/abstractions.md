@@ -1,2 +1,3 @@
 # Abstractions
-Prefer concrete solutions to speculative generalization. Introduce abstractions when they express a stable domain concept, isolate a real dependency or eliminate meaningful repeated knowledge. Similar syntax alone does not justify sharing code. Preserve architectural boundaries.
+
+Ask whether similar rules would change for the same reason. Similar syntax alone is weak evidence. Share a stable domain concept or isolate a real dependency when doing so makes future changes easier to locate.
