@@ -8,7 +8,7 @@ Central source for reusable development rules for AI coding agents.
 | --- | --- |
 | [Project Workflow](.agents/skills/project-workflow/SKILL.md) | Shared decision boundaries, skill selection and task-specific repository workflows. |
 | [Readable Code](.agents/skills/readable-code/SKILL.md) | Write and review code for first-time readers. Require concise public API docs covering every parameter. Load focused references only for unresolved decisions. Supports TypeScript, Kotlin and Java. |
-| [TypeScript Architecture](.agents/skills/typescript-architecture/SKILL.md) | Feature boundaries, Clean Architecture, dependency direction and incremental architectural changes. |
+| [TypeScript-Architektur](.agents/skills/typescript-architecture/SKILL.md) | Modulgrenzen und Abhängigkeiten anhand der Projektvorgaben prüfen. Profile für Clean Architecture und Feature-Sliced Design nur bei offenen Fragen laden. |
 
 ## Usage
 
