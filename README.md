@@ -6,6 +6,7 @@ Central source for reusable development rules for AI coding agents.
 
 | Skill | Purpose |
 | --- | --- |
+| [Project Workflow](.agents/skills/project-workflow/SKILL.md) | Shared decision boundaries, skill selection and task-specific repository workflows. |
 | [Readable Code](.agents/skills/readable-code/SKILL.md) | Write and review code for first-time readers. Require concise public API docs covering every parameter. Load focused references only for unresolved decisions. Supports TypeScript, Kotlin and Java. |
 | [TypeScript Architecture](.agents/skills/typescript-architecture/SKILL.md) | Feature boundaries, Clean Architecture, dependency direction and incremental architectural changes. |
 
@@ -22,8 +23,8 @@ Add scripts in the consuming project's package.json, selecting the skills needed
 ```json
 {
   "scripts": {
-    "skills:sync": "agent-skills sync readable-code typescript-architecture",
-    "skills:check": "agent-skills check readable-code typescript-architecture"
+    "skills:sync": "agent-skills sync project-workflow readable-code typescript-architecture",
+    "skills:check": "agent-skills check project-workflow readable-code typescript-architecture"
   }
 }
 ```
@@ -31,6 +32,12 @@ Add scripts in the consuming project's package.json, selecting the skills needed
 Run `npm run skills:sync` explicitly after installing/updating the package and commit the local copies under `.agents/skills/` together with the package and lockfile. This command replaces the selected package-owned directories, including obsolete files; do not make local edits inside those directories. Other skills are not touched. The installation itself does not modify the consuming repository.
 
 Reference the local SKILL.md files in AGENTS.md so agents can read them before npm installation. Run `npm run skills:check` after `npm ci` in CI; the check fails on missing, changed or extra files in selected skills without writing anything.
+
+## Shared project rules
+
+Maintain common rules only in `.agents/skills/project-workflow/` here. Consumers keep their repository name, uppercase commit prefix, project constraints and a mandatory link to the local `.agents/skills/project-workflow/SKILL.md` in AGENTS.md. Install the three skills together for this workflow. Its references are mandatory only for the actions listed in the entry file.
+
+A consumer stays on its reviewed revision until explicitly upgraded. Change shared rules here first, then update each consumer through its pinned dependency and sync scripts. CI verifies the copies against that revision.
 
 ## Versioning
 
