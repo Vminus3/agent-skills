@@ -6,7 +6,7 @@ Central source for reusable development rules for AI coding agents.
 
 | Skill | Purpose |
 | --- | --- |
-| [Project Workflow](.agents/skills/project-workflow/SKILL.md) | Shared decision boundaries, skill selection and task-specific repository workflows. |
+| [Project Workflow](.agents/skills/project-workflow/SKILL.md) | Gemeinsame Entscheidungsregeln, aufgabenbezogene Abläufe und Skill-Auswahl mit kurzer Aktivierungsmeldung. |
 | [Codeprüfung](.agents/skills/code-review/SKILL.md) | Prüft Änderungen nach Risiko und kennzeichnet unabhängige Reviews und Selbstprüfungen. |
 | [Readable Code](.agents/skills/readable-code/SKILL.md) | Write and review code for first-time readers. Require concise public API docs covering every parameter. Load focused references only for unresolved decisions. Supports TypeScript, Kotlin and Java. |
 | [TypeScript-Architektur](.agents/skills/typescript-architecture/SKILL.md) | Modulgrenzen und Abhängigkeiten anhand der Projektvorgaben prüfen. Profile für Clean Architecture und Feature-Sliced Design nur bei offenen Fragen laden. |

@@ -4,6 +4,8 @@ description: Gemeinsame Arbeitsregeln für Repositories, deren AGENTS.md diesen 
 ---
 # Projektarbeit
 
+Nenne pro Auftrag jeden tatsächlich gelesenen Skill einschließlich `project-workflow` genau einmal vor seiner ersten Anwendung. Gib kurz den konkreten Auslöser an. Bündle gleichzeitig aktivierte Skills.
+
 Arbeite im angegebenen Repository auf Basis des genannten Branches, sonst des Standardbranches. Prüfe lokale Vorgaben, relevante Anforderungen, Issues, ADRs, Code und Tests gezielt. Projektregeln und ADRs haben Vorrang. Melde fehlenden Pflichtzugriff vor der betroffenen Arbeit.
 
 ## Ticketstart
