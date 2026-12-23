@@ -14,6 +14,6 @@
 
 Nach jeder in main integrierten Paketaktualisierung im selben Auftrag auch Vminus3/pv-dachplaner und Vminus3/github-mcp-server aktualisieren. Reine Änderungen der Repository-Dokumentation lösen kein Update aus.
 
-- Beide Projekte auf denselben geprüften Paket-Commit fixieren. Jeweils vom aktuellen main ausgehen, das Lockfile mit npm erzeugen, npm ci, skills:sync, skills:check und die Projektprüfungen ausführen.
-- Für reine Aktualisierungen von @vminus3/agent-skills gilt abweichend vom allgemeinen PR-Ablauf in project-workflow die Freigabe zum direkten Commit auf main ohne eigenen Branch oder PR. Den Diff auf Paketverweis, Lockfile und synchronisierte Skill-Dateien begrenzen. Den Stand auf GitHub und die CI prüfen.
+- Beide Projekte auf denselben geprüften Paket-Commit fixieren. Jeweils vom aktuellen main ausgehen, in package.json die Auswahllisten von skills:sync und skills:check um neu benötigte Workflow-Skills ergänzen, das Lockfile mit npm erzeugen, npm ci, skills:sync, skills:check und die Projektprüfungen ausführen.
+- Für reine Aktualisierungen von @vminus3/agent-skills gilt abweichend vom allgemeinen PR-Ablauf in project-workflow die Freigabe zum direkten Commit auf main ohne eigenen Branch oder PR. Den Diff auf Paketverweis, Skill-Auswahl, Lockfile und synchronisierte Skill-Dateien begrenzen. Den Stand auf GitHub und die CI prüfen.
 - Bei weiteren Projektänderungen den regulären PR-Ablauf nutzen. Branchschutz respektieren, fremde Änderungen erhalten und bei gesperrtem Direktzugriff einen PR verwenden.
