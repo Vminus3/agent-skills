@@ -35,7 +35,7 @@ Reference the local SKILL.md files in AGENTS.md so agents can read them before n
 
 ## Shared project rules
 
-Bei Ticketaufträgen empfiehlt der gemeinsame Workflow vor der Umsetzung ein Modell und eine Reasoning-Stufe.
+Bei Ticketaufträgen zeigt der gemeinsame Workflow zuerst Ziel, Auftrag und Akzeptanzkriterien. Die Modell- und Reasoning-Empfehlung steht am Ende. Die Bearbeitung beginnt nach dem Startsignal.
 
 Maintain common rules only in `.agents/skills/project-workflow/` here. Consumers keep their repository name, uppercase commit prefix, project constraints and a mandatory link to the local `.agents/skills/project-workflow/SKILL.md` in AGENTS.md. Install the three skills together for this workflow. Its references are mandatory only for the actions listed in the entry file.
 

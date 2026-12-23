@@ -8,7 +8,11 @@ Arbeite im angegebenen Repository auf Basis des genannten Branches, sonst des St
 
 ## Ticketstart
 
-Zeige nach kurzer Sichtung und vor der Umsetzung in einer Zeile das empfohlene Modell, die Reasoning-Stufe und den Grund. Berücksichtige Umfang, offene Fragen und Fehlerfolgen. Prüfe verfügbare Modelle und unterstützte Stufen, sofern die Umgebung sie nennt. Kennzeichne sonst die Verfügbarkeit als ungeprüft. Arbeite direkt weiter. Wechsle das Modell nur auf Wunsch.
+Lies das Ticket zunächst nur zur Sichtung. Zeige Nummer und Titel, Ziel, konkreten Auftrag, Akzeptanzkriterien und relevante offene Punkte. Erfinde keine fehlenden Anforderungen.
+
+Nenne am Ende das empfohlene Modell, die Reasoning-Stufe und einen kurzen Grund anhand von Umfang, offenen Fragen und Fehlerfolgen. Prüfe verfügbare Modelle und unterstützte Stufen, sofern die Umgebung sie nennt. Kennzeichne sonst die Verfügbarkeit als ungeprüft.
+
+Beende danach die Antwort. Warte auf ein ausdrückliches Startsignal, damit der Auftraggeber vorher Modell oder Reasoning-Stufe wechseln kann. Bis dahin beginnen weder Planung noch Umsetzung oder Schreibzugriffe. Nach Freigabe mit dem gewählten Modell und der gewählten Stufe weiterarbeiten, ohne den Ticketstart zu wiederholen.
 
 ## Entscheidungen
 
