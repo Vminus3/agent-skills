@@ -6,6 +6,10 @@ description: Gemeinsame Arbeitsregeln für Repositories, deren AGENTS.md diesen 
 
 Arbeite im angegebenen Repository auf Basis des genannten Branches, sonst des Standardbranches. Prüfe lokale Vorgaben, relevante Anforderungen, Issues, ADRs, Code und Tests gezielt. Projektregeln und ADRs haben Vorrang. Melde fehlenden Pflichtzugriff vor der betroffenen Arbeit.
 
+## Ticketstart
+
+Zeige nach kurzer Sichtung und vor der Umsetzung in einer Zeile das empfohlene Modell, die Reasoning-Stufe und den Grund. Berücksichtige Umfang, offene Fragen und Fehlerfolgen. Prüfe verfügbare Modelle und unterstützte Stufen, sofern die Umgebung sie nennt. Kennzeichne sonst die Verfügbarkeit als ungeprüft. Arbeite direkt weiter. Wechsle das Modell nur auf Wunsch.
+
 ## Entscheidungen
 
 | Situation | Vorgehen |
