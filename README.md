@@ -38,6 +38,8 @@ Reference the local SKILL.md files in AGENTS.md so agents can read them before n
 
 Bei Fehlerkorrekturen dokumentiert der Agent den Vorher-Nachher-Vergleich oder benennt fehlende Nachweise. Nur komplexe Fälle erfordern die [Vertiefung zur Fehlereingrenzung](.agents/skills/project-workflow/references/regression.md).
 
+Bei wesentlichen offenen Anforderungen bietet der Workflow eine kurze [Anleitung zur Klärung und Ticketvorlage](.agents/skills/project-workflow/references/requirements.md).
+
 Bei Ticketaufträgen zeigt der gemeinsame Workflow zuerst Ziel, Auftrag und Akzeptanzkriterien. Die Modell- und Reasoning-Empfehlung steht am Ende. Die Bearbeitung beginnt nach dem Startsignal.
 
 Maintain common rules only in `.agents/skills/project-workflow/` here. Consumers keep their repository name, uppercase commit prefix, project constraints and a mandatory link to the local `.agents/skills/project-workflow/SKILL.md` in AGENTS.md. Für diesen Ablauf alle vier Skills gemeinsam installieren. Its references are mandatory only for the actions listed in the entry file.
