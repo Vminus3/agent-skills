@@ -41,7 +41,7 @@ Maintain common rules only in `.agents/skills/project-workflow/` here. Consumers
 
 Nach der Integration einer Paketänderung werden beide internen Projekte im selben Auftrag aktualisiert. Für reine Skill-Updates gilt die [Direktfreigabe in AGENTS.md](AGENTS.md#interne-skill-updates). Die CI prüft die lokalen Kopien gegen die festgelegte Revision.
 
-Bei Funktionsentwicklung ergänzt eine eigene Referenz den gemeinsamen Ablauf vom Auftrag bis zum geprüften PR. Zwei [Prüffälle](docs/feature-workflow-prueffaelle.md) zeigen die Anwendung in den internen Projekten.
+Bei Funktionsentwicklung ergänzt eine eigene Referenz den gemeinsamen Ablauf vom Auftrag bis zum geprüften PR.
 
 ## Versioning
 
