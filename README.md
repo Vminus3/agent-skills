@@ -37,11 +37,11 @@ Reference the local SKILL.md files in AGENTS.md so agents can read them before n
 
 Maintain common rules only in `.agents/skills/project-workflow/` here. Consumers keep their repository name, uppercase commit prefix, project constraints and a mandatory link to the local `.agents/skills/project-workflow/SKILL.md` in AGENTS.md. Install the three skills together for this workflow. Its references are mandatory only for the actions listed in the entry file.
 
-A consumer stays on its reviewed revision until explicitly upgraded. Change shared rules here first, then update each consumer through its pinned dependency and sync scripts. CI verifies the copies against that revision.
+Nach der Integration einer Paketänderung werden beide internen Projekte im selben Auftrag aktualisiert. Für reine Skill-Updates gilt die [Direktfreigabe in AGENTS.md](AGENTS.md#interne-skill-updates). Die CI prüft die lokalen Kopien gegen die festgelegte Revision.
 
 ## Versioning
 
-Use SemVer, a pinned Git commit or release tag, and the lockfile. Review consumer upgrades through pull requests. Releases are created manually. The package is marked private to prevent accidental npm registry publication; the GitHub repository is public.
+Use SemVer, a pinned Git commit or release tag, and the lockfile. Releases are created manually. The package is marked private to prevent accidental npm registry publication; the GitHub repository is public.
 
 ## Development
 
