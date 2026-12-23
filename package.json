@@ -1,6 +1,6 @@
 {
   "name": "@vminus3/agent-skills",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "private": true,
   "description": "Reusable development skills for AI coding agents",
   "type": "module",

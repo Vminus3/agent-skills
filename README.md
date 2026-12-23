@@ -41,6 +41,8 @@ Maintain common rules only in `.agents/skills/project-workflow/` here. Consumers
 
 Nach der Integration einer Paketänderung werden beide internen Projekte im selben Auftrag aktualisiert. Für reine Skill-Updates gilt die [Direktfreigabe in AGENTS.md](AGENTS.md#interne-skill-updates). Die CI prüft die lokalen Kopien gegen die festgelegte Revision.
 
+Bei Funktionsentwicklung ergänzt eine eigene Referenz den gemeinsamen Ablauf vom Auftrag bis zum geprüften PR.
+
 ## Versioning
 
 Use SemVer, a pinned Git commit or release tag, and the lockfile. Releases are created manually. The package is marked private to prevent accidental npm registry publication; the GitHub repository is public.
