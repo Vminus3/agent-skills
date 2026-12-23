@@ -30,6 +30,7 @@ Nutze gezielte Ausschnitte und vorhandene Ergebnisse. Vermeide unnötige Logs, R
 
 Lies die folgenden lokalen Dateien einmal vor der jeweiligen Tätigkeit. Lade keine anderen Referenzen auf Vorrat.
 
+- Ausdrücklicher Prüfauftrag → [Codeprüfung](../code-review/SKILL.md), ausschließlich lesend.
 - Codeänderung oder Review → [readable-code](../readable-code/SKILL.md).
 - Vor Planung, Änderung oder Review von TS/TSX-Features, Fachlogik, Refactorings oder Architektur → [typescript-architecture](../typescript-architecture/SKILL.md). Reine Texte und Styles ohne Strukturänderung ausgenommen.
 - Entwicklung oder technische Änderung → [Umsetzung](references/development.md).

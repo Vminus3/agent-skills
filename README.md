@@ -7,6 +7,7 @@ Central source for reusable development rules for AI coding agents.
 | Skill | Purpose |
 | --- | --- |
 | [Project Workflow](.agents/skills/project-workflow/SKILL.md) | Shared decision boundaries, skill selection and task-specific repository workflows. |
+| [Codeprüfung](.agents/skills/code-review/SKILL.md) | Prüft Änderungen nach Risiko und kennzeichnet unabhängige Reviews und Selbstprüfungen. |
 | [Readable Code](.agents/skills/readable-code/SKILL.md) | Write and review code for first-time readers. Require concise public API docs covering every parameter. Load focused references only for unresolved decisions. Supports TypeScript, Kotlin and Java. |
 | [TypeScript-Architektur](.agents/skills/typescript-architecture/SKILL.md) | Modulgrenzen und Abhängigkeiten anhand der Projektvorgaben prüfen. Profile für Clean Architecture und Feature-Sliced Design nur bei offenen Fragen laden. |
 
@@ -23,8 +24,8 @@ Add scripts in the consuming project's package.json, selecting the skills needed
 ```json
 {
   "scripts": {
-    "skills:sync": "agent-skills sync project-workflow readable-code typescript-architecture",
-    "skills:check": "agent-skills check project-workflow readable-code typescript-architecture"
+    "skills:sync": "agent-skills sync project-workflow readable-code typescript-architecture code-review",
+    "skills:check": "agent-skills check project-workflow readable-code typescript-architecture code-review"
   }
 }
 ```
@@ -37,7 +38,7 @@ Reference the local SKILL.md files in AGENTS.md so agents can read them before n
 
 Bei Ticketaufträgen zeigt der gemeinsame Workflow zuerst Ziel, Auftrag und Akzeptanzkriterien. Die Modell- und Reasoning-Empfehlung steht am Ende. Die Bearbeitung beginnt nach dem Startsignal.
 
-Maintain common rules only in `.agents/skills/project-workflow/` here. Consumers keep their repository name, uppercase commit prefix, project constraints and a mandatory link to the local `.agents/skills/project-workflow/SKILL.md` in AGENTS.md. Install the three skills together for this workflow. Its references are mandatory only for the actions listed in the entry file.
+Maintain common rules only in `.agents/skills/project-workflow/` here. Consumers keep their repository name, uppercase commit prefix, project constraints and a mandatory link to the local `.agents/skills/project-workflow/SKILL.md` in AGENTS.md. Für diesen Ablauf alle vier Skills gemeinsam installieren. Its references are mandatory only for the actions listed in the entry file.
 
 Nach der Integration einer Paketänderung werden beide internen Projekte im selben Auftrag aktualisiert. Für reine Skill-Updates gilt die [Direktfreigabe in AGENTS.md](AGENTS.md#interne-skill-updates). Die CI prüft die lokalen Kopien gegen die festgelegte Revision.
 
