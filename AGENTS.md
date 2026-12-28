@@ -10,10 +10,12 @@
 - Maintain the npm package and synchronization CLI in TypeScript. Keep runtime dependencies empty and compiled output outside Git. Run `npm ci`, `npm run check`, `npm test` and verify the npm package contents after changes.
 - Increment the package version for each releasable increment using SemVer. Pin consumer Git dependencies to an explicit commit or manually created release tag; never move existing tags. Das Paket ist ausschließlich eine Entwicklungsabhängigkeit.
 
-## Interne Skill-Updates
+## Merge und interne Skill-Updates
 
-Nach jeder in main integrierten Paketaktualisierung im selben Auftrag auch Vminus3/pv-dachplaner und Vminus3/github-mcp-server aktualisieren. Reine Änderungen der Repository-Dokumentation lösen kein Update aus.
+Die zum jeweiligen Auftrag gehörenden PRs in Vminus3/agent-skills nach abgeschlossener Umsetzung und erfolgreichen Pflichtprüfungen des aktuellen Stands direkt ohne erneute Rückfrage mergen. Branchschutz und erforderliche Reviews beachten.
 
-- Beide Projekte auf denselben geprüften Paket-Commit fixieren. Jeweils vom aktuellen main ausgehen, in package.json die Auswahllisten von skills:sync und skills:check um neu benötigte Workflow-Skills ergänzen, das Lockfile mit npm erzeugen, npm ci, skills:sync, skills:check und die Projektprüfungen ausführen.
-- Für reine Aktualisierungen von @vminus3/agent-skills gilt abweichend vom allgemeinen PR-Ablauf in project-workflow die Freigabe zum direkten Commit auf main ohne eigenen Branch oder PR. Den Diff auf Paketverweis, Skill-Auswahl, Lockfile und synchronisierte Skill-Dateien begrenzen. Den Stand auf GitHub und die CI prüfen.
-- Bei weiteren Projektänderungen den regulären PR-Ablauf nutzen. Branchschutz respektieren, fremde Änderungen erhalten und bei gesperrtem Direktzugriff einen PR verwenden.
+Nach jedem Merge einer Paketaktualisierung im selben Auftrag alle eigenen Repositories von Vminus3 ermitteln, die agent-skills verwenden. Auch private Projekte und andere Einbindungsarten als npm berücksichtigen. Reine Repository-Dokumentation löst keine Verteilung aus.
+
+- Alle Verbraucher auf denselben geprüften Merge-Commit fixieren. Pro Repository vom aktuellen main ausgehen und die neue Revision, zugehörige Lockdateien, CI-Verweise, dokumentierte Pins und synchronisierten Skill-Dateien zusammen direkt auf main committen. Für diese Updates sind weder Branch noch PR noch erneute Freigabe nötig. Andere Projektänderungen getrennt nach dem regulären Ablauf behandeln.
+- Das jeweilige Projektverfahren verwenden. Bei npm die Entwicklungsabhängigkeit aktualisieren, bei Bedarf die Skill-Auswahl ergänzen, das Lockfile mit npm erzeugen und npm ci, skills:sync und skills:check ausführen. Bei Python-Projekten mit skills.lock.toml die Revision und den CI-Checkout gemeinsam aktualisieren und das lokale Sync- und Prüfskript verwenden.
+- Fremde Änderungen und nicht verwaltete Skills erhalten. Projektprüfungen ausführen, GitHub-Stand und CI je Repository kontrollieren. Bei gesperrtem Direktzugriff einen PR verwenden und nach erfolgreichen Pflichtprüfungen und erforderlichen Reviews direkt mergen. Blocker einzeln melden und alle übrigen Updates fortsetzen.
