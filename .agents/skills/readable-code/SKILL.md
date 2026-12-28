@@ -1,6 +1,6 @@
 ---
 name: readable-code
-description: Write, modify, refactor and review source code for human comprehension. Apply to implementation, bug fixes, tests and code reviews across languages, especially TypeScript, Kotlin and Java.
+description: Write, modify, refactor and review source code for human comprehension. Apply to implementation, bug fixes, tests and code reviews across languages, especially Python, TypeScript, Kotlin and Java.
 ---
 # Readable Code
 
@@ -8,7 +8,14 @@ Help a developer unfamiliar with the code understand and safely change it.
 
 ## Context management
 
-Use this file alone by default. Open a reference only to resolve a specific decision the rules below leave open. A matching topic, language or workflow step alone never triggers a read. Never preload the collection or reread material already in context.
+Before writing, changing or reviewing code, read each matching language reference once per context. Skip unrelated languages.
+
+- Python (`.py`, `.pyi`, `.pyw`): references/languages/python.md
+- TypeScript (`.ts`, `.tsx`, `.mts`, `.cts`): references/languages/typescript.md
+- Kotlin (`.kt`, `.kts`): references/languages/kotlin.md
+- Java (`.java`): references/languages/java.md
+
+Open other references only for specific unresolved decisions. Never preload the collection or reread material already in context.
 
 ## Scope
 
@@ -27,7 +34,7 @@ Read applicable AGENTS.md, architecture rules and nearby code. Resolve consequen
 
 ## Documentation
 
-Document every public or exported function, method, constructor and accessor using the language's standard format. Usually write one short sentence plus a meaningful `@param` for every parameter, including optional ones. Include relevant units and constraints. Add return or exception details only when callers need them. Omit obvious details, examples, cross-references and metadata tags.
+Document every public or exported function, method, constructor and accessor using the language's standard format. Usually write one short sentence plus a meaningful description for every caller-supplied parameter, including optional ones. Use `@param` where supported and docstring parameter sections in Python. Include relevant units and constraints. Add return or exception details only when callers need them. Omit obvious details, examples, cross-references and metadata tags.
 
 Keep comments current. Explain reasons, invariants and tradeoffs without narrating the code.
 
@@ -43,4 +50,3 @@ Review the diff once. Can a new reader locate the rule, trace effects and unders
 - Shared logic and safe changes: references/abstractions.md, references/refactoring.md
 - API conventions and errors: references/comments.md, references/error-handling.md
 - Test design and deeper review: references/testing.md, references/review-checklist.md
-- Language idioms: references/languages/typescript.md, references/languages/kotlin.md, references/languages/java.md
