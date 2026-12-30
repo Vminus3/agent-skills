@@ -48,6 +48,8 @@ Nach der Integration einer Paketänderung werden alle eigenen Repositories von V
 
 Bei Funktionsentwicklung ergänzt eine eigene Referenz den gemeinsamen Ablauf vom Auftrag bis zum geprüften PR.
 
+Bei vorhandener CI werden vollständige automatisierte Projektprüfungen ausschließlich dort ausgeführt. Lokale Prüfungen bleiben gezielten Entwicklungs- und Fehlernachweisen sowie nicht durch CI abdeckbaren Pflichtprüfungen vorbehalten. Ohne CI sind die vollständigen Prüfungen lokal erforderlich. Siehe [Umsetzungsregeln](.agents/skills/project-workflow/references/development.md).
+
 ## Versioning
 
 Use SemVer, a pinned Git commit or release tag, and the lockfile. Releases are created manually. The package is marked private to prevent accidental npm registry publication; the GitHub repository is public.
