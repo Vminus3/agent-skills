@@ -14,6 +14,8 @@
 
 Die zum jeweiligen Auftrag gehörenden PRs in Vminus3/agent-skills nach abgeschlossener Umsetzung und erfolgreichen Pflichtprüfungen des aktuellen Stands direkt ohne erneute Rückfrage mergen. Branchschutz und erforderliche Reviews beachten.
 
+Nach erfolgreichem Merge keine Branches manuell löschen. Die automatische Branch-Bereinigung übernimmt GitHub, sofern aktiviert. Ein verbliebener Branch ist kein Blocker für den Ticketabschluss; keine gesonderte Löschfreigabe einholen.
+
 Nach jedem Merge einer Paketaktualisierung im selben Auftrag alle eigenen Repositories von Vminus3 ermitteln, die agent-skills verwenden. Auch private Projekte und andere Einbindungsarten als npm berücksichtigen. Reine Repository-Dokumentation löst keine Verteilung aus.
 
 - Alle Verbraucher auf denselben geprüften Merge-Commit fixieren. Pro Repository vom aktuellen main ausgehen und die neue Revision, zugehörige Lockdateien, CI-Verweise, dokumentierte Pins und synchronisierten Skill-Dateien zusammen direkt auf main committen. Für diese Updates sind weder Branch noch PR noch erneute Freigabe nötig. Andere Projektänderungen getrennt nach dem regulären Ablauf behandeln.
