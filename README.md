@@ -38,7 +38,7 @@ Reference the local SKILL.md files in AGENTS.md so agents can read them before n
 
 Bei Fehlerkorrekturen dokumentiert der Agent den Vorher-Nachher-Vergleich oder benennt fehlende Nachweise. Nur komplexe Fälle erfordern die [Vertiefung zur Fehlereingrenzung](.agents/skills/project-workflow/references/regression.md).
 
-Bei wesentlichen offenen Anforderungen bietet der Workflow eine kurze [Anleitung zur Klärung und Ticketvorlage](.agents/skills/project-workflow/references/requirements.md). Tickets mit konkreten offenen Auftraggeberfragen erhalten gemäß [GitHub-Regeln](.agents/skills/project-workflow/references/github.md) das Label `question` bis zur vollständigen Klärung.
+Bei wesentlichen offenen Anforderungen bietet der Workflow eine kurze [Anleitung zur Klärung und Ticketvorlage](.agents/skills/project-workflow/references/requirements.md). Jedes neue Ticket beschreibt das Ziel kurz und verständlich in mindestens zwei vollständigen Sätzen. Tickets mit konkreten offenen Auftraggeberfragen erhalten gemäß [GitHub-Regeln](.agents/skills/project-workflow/references/github.md) das Label `question` bis zur vollständigen Klärung.
 
 Bei Ticketaufträgen zeigt der gemeinsame Workflow zuerst Ziel, Auftrag und Akzeptanzkriterien. Die Modell- und Reasoning-Empfehlung steht am Ende. Die Bearbeitung beginnt nach dem Startsignal.
 
