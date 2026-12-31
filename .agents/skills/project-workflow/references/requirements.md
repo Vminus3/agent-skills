@@ -6,7 +6,7 @@
 
 ## Ticketvorlage
 
-- **Ziel** – Welches Ergebnis braucht der Nutzer?
+- **Ziel** – Mindestens zwei vollständige Sätze (vorzugsweise zwei bis vier): Was soll umgesetzt werden, warum und mit welchem erwarteten Ergebnis? Der wesentliche Umfang muss ohne Akzeptanzkriterien verständlich sein; siehe [GitHub-Regeln](github.md#issues).
 - **Umfang** – Welches Verhalten soll sich ändern?
 - **Ausschlüsse** – Was bleibt außerhalb des Auftrags?
 - **Akzeptanzkriterien** – Unter welcher Bedingung ist welches Ergebnis beobachtbar?
