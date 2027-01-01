@@ -38,13 +38,15 @@ Reference the local SKILL.md files in AGENTS.md so agents can read them before n
 
 Bei Fehlerkorrekturen dokumentiert der Agent den Vorher-Nachher-Vergleich oder benennt fehlende Nachweise. Nur komplexe Fälle erfordern die [Vertiefung zur Fehlereingrenzung](.agents/skills/project-workflow/references/regression.md).
 
+Der [Ticketzuschnitt](.agents/skills/project-workflow/references/github.md#ticketzuschnitt) begrenzt jedes Umsetzungsticket auf ein eigenständig prüfbares und integrierbares Ergebnis. Größere Vorhaben werden vor dem Start aufgeteilt. Neue Anforderungen erhalten eigene Folgetickets.
+
 Bei wesentlichen offenen Anforderungen bietet der Workflow eine kurze [Anleitung zur Klärung und Ticketvorlage](.agents/skills/project-workflow/references/requirements.md). Jedes neue Ticket beschreibt das Ziel kurz und verständlich in mindestens zwei vollständigen Sätzen. Tickets mit konkreten offenen Auftraggeberfragen erhalten gemäß [GitHub-Regeln](.agents/skills/project-workflow/references/github.md) das Label `question` bis zur vollständigen Klärung.
 
 Bei Ticketaufträgen zeigt der gemeinsame Workflow zuerst Ziel, Auftrag und Akzeptanzkriterien. Die Modell- und Reasoning-Empfehlung steht am Ende. Die Bearbeitung beginnt nach dem Startsignal.
 
 Maintain common rules only in `.agents/skills/project-workflow/` here. Consumers keep their repository name, uppercase commit prefix, project constraints and a mandatory link to the local `.agents/skills/project-workflow/SKILL.md` in AGENTS.md. Für diesen Ablauf alle vier Skills gemeinsam installieren. Its references are mandatory only for the actions listed in the entry file.
 
-Nach der Integration einer Paketänderung werden alle eigenen Repositories von Vminus3 mit eingebundenen Skills im selben Auftrag aktualisiert. Für reine Skill-Updates gilt die [Direktfreigabe in AGENTS.md](AGENTS.md#interne-skill-updates). Die Updates erfolgen direkt auf main mit dem jeweiligen Projektverfahren. Die CI prüft die lokalen Kopien gegen die festgelegte Revision.
+Nach der Integration einer Paketänderung werden alle eigenen Repositories von Vminus3 mit eingebundenen Skills im selben Auftrag aktualisiert. Für reine Skill-Updates gilt die [Direktfreigabe in AGENTS.md](AGENTS.md#merge-und-interne-skill-updates). Die Updates erfolgen direkt auf main mit dem jeweiligen Projektverfahren. Die CI prüft die lokalen Kopien gegen die festgelegte Revision.
 
 Bei Funktionsentwicklung ergänzt eine eigene Referenz den gemeinsamen Ablauf vom Auftrag bis zum geprüften PR.
 

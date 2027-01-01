@@ -16,6 +16,10 @@ Nenne am Ende das empfohlene Modell, die Reasoning-Stufe und einen kurzen Grund 
 
 Beende danach die Antwort. Warte auf ein ausdrückliches Startsignal, damit der Auftraggeber vorher Modell oder Reasoning-Stufe wechseln kann. Bis dahin beginnen weder Planung noch Umsetzung oder Schreibzugriffe. Nach Freigabe mit dem gewählten Modell und der gewählten Stufe weiterarbeiten, ohne den Ticketstart zu wiederholen.
 
+## Ticketumfang
+
+Prüfe bei der Planung, vor der Umsetzung und bei neuen Anforderungen den [Ticketzuschnitt](references/github.md#ticketzuschnitt). Ein Umsetzungsticket hat genau ein eigenständig prüfbares und integrierbares Ergebnis. Halte den vereinbarten Umfang während der Arbeit stabil.
+
 ## Entscheidungen
 
 | Situation | Vorgehen |

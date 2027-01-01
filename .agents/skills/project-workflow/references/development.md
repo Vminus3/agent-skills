@@ -1,5 +1,7 @@
 # Umsetzung
 
+Prüfe den [Ticketzuschnitt](github.md#ticketzuschnitt) vor der ersten Änderung und bei jeder Erweiterung des Auftrags.
+
 - Kläre Ziel, Umfang, Ablauf, Daten, Grenzfälle und beobachtbare Akzeptanzkriterien. Frage nur nach fehlenden entscheidenden Angaben. Nutze bei Abstimmungs- oder Nachverfolgungsbedarf ein Issue.
 - Bei Fehlern Ist und Soll anhand von Ticket, Anforderungen und Tests klären. Fehlende Kriterien ergänzen. Prüfe möglichst vor der Korrektur, dass ein vorhandener oder neuer Regressionstest genau an der gemeldeten Abweichung scheitert. Behebe die Ursache und wiederhole denselben Test. Berichte Ausgangsstand, Abweichung und Ergebnis. Fehlt der Nachweis, nenne Belege, Unsicherheit und manuelle Prüfschritte mit erwartetem Ergebnis. Nur bei komplexen Fehlern [Fehler eingrenzen](regression.md) lesen.
 - Bestehende Komponenten wiederverwenden. Migrationen auf betroffene Module begrenzen. Fachfremde Fehler melden, vorhandene Tickets prüfen und vor neuer Ticketanlage fragen.
