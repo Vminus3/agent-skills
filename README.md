@@ -11,6 +11,8 @@ Central source for reusable development rules for AI coding agents.
 | [Readable Code](.agents/skills/readable-code/SKILL.md) | Write and review code for first-time readers. Require concise public API docs covering every parameter. Read the matching language references for Python, TypeScript, Kotlin and Java when writing or reviewing code. Load other references only for unresolved decisions. |
 | [TypeScript-Architektur](.agents/skills/typescript-architecture/SKILL.md) | Modulgrenzen und Abhängigkeiten anhand der Projektvorgaben prüfen. Profile für Clean Architecture und Feature-Sliced Design nur bei offenen Fragen laden. |
 
+Epics verwenden den nativen GitHub-Typ `Epic` und einen Titel ohne `Epic:`-Präfix. Die [GitHub-Regeln](.agents/skills/project-workflow/references/github.md) trennen Typ, Hierarchie und Abhängigkeiten.
+
 ## Usage
 
 Install the Git package as a development dependency. Pin an actual released tag or full commit SHA (rather than main) and commit the generated lockfile.
